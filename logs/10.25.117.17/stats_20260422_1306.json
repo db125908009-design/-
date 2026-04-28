@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-04-22 05:05:01",
+  "cpu_load_1min": 1.58,
+  "memory_used_mb": 1122,
+  "network_delta_bytes": {
+    "rx_per_min": 2802,
+    "tx_per_min": 1590
+  }
+}
